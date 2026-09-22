@@ -1,0 +1,86 @@
+{
+  "identifier" : "3B4C5D6E",
+  "nonRenewingSubscriptions" : [],
+  "products" : [],
+  "settings" : {
+    "_failTransactionsEnabled" : false,
+    "_locale" : "en_US",
+    "_storefront" : "USA"
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "21458302",
+      "localizations" : [],
+      "name" : "Light Pro",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "7.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "6742301001",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Weekly access to Light Pro",
+              "displayName" : "Light Pro Weekly",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "light_weekly_8",
+          "recurringSubscriptionPeriod" : "P1W",
+          "referenceName" : "Weekly 7.99",
+          "subscriptionGroupID" : "21458302",
+          "type" : "RecurringSubscription"
+        },
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "14.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "6742301002",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Weekly access to Light Pro",
+              "displayName" : "Light Pro Weekly Plus",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "light_weekly_15",
+          "recurringSubscriptionPeriod" : "P1W",
+          "referenceName" : "Weekly 14.99",
+          "subscriptionGroupID" : "21458302",
+          "type" : "RecurringSubscription"
+        },
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "24.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "6742301003",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "3 months of Light Pro",
+              "displayName" : "Light Pro 3 Months",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "light_3month_25",
+          "recurringSubscriptionPeriod" : "P3M",
+          "referenceName" : "3 Months 24.99",
+          "subscriptionGroupID" : "21458302",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}

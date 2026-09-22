@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Secrets — these must never be committed.
+.env
+.env.local
+*.env.local
+backend/.env
+
+# Node / Next
+node_modules/
+.next/
+
+# Exports of deleted user records — real PII, keep them off the remote.
+deleted-users-backup-*.json
+
+# macOS / editors
+.DS_Store
+.idea/
+
+# Xcode
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+
+# Local backup of the old app icon
+app/AppIcon-previous.png
